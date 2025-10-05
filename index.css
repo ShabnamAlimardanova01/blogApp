@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    color: #333;
+  }
+  
+  .app {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  }
+
+  .post-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .post-form input,
+  .post-form textarea {
+    width: 90%;
+    margin: 10px 0;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .post-form input:focus,
+  .post-form textarea:focus {
+    border-color: #f77f00;
+    box-shadow: 0 0 8px rgba(247,127,0,0.4);
+  }
+  
+  .post-form button {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    border: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .post-form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(238,9,121,0.4);
+  }
+ 
+  .post-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .post {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    position: relative;
+  }
+  
+  .post:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+  }
+
+  .post-title {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #222;
+    margin-bottom: 10px;
+  }
+
+  .post-body {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+  }
+
+  .deletePost {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #ff4e50, #f9d423);
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .editPost {
+    position: absolute;
+    top: 15px;
+    right: 90px;   
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  
+  .deletePost:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(249,212,35,0.4);
+  }
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: white;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 16px;
+  width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  text-align: center;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {transform: translateY(-50px); opacity:0;}
+  to {transform: translateY(0); opacity:1;}
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#editTitle, #editBody {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+#editTitle:focus, #editBody:focus {
+  border-color: #f77f00;
+}
+
+#saveEdit {
+  background: linear-gradient(135deg,#ff6a00,#ee0979);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#saveEdit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(238,9,121,0.4);
+}
+
+  

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog App</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <div class="app">
+    <h1 class="title">✨ My Fancy Blog ✨</h1>
+
+    <div class="post-form">
+      <input type="text" id="postInput" placeholder="Post başlığı..." /> <br/>
+      <textarea id="postBody" placeholder="Məzmunu yaz..."></textarea>
+      <button id="addPost">➕ Əlavə et</button>
+    </div>
+
+    <div class="post-container">
+      <div>Loading...</div>
+    </div>
+  </div>
+  
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>Postu Dəyiş</h2>
+      <input type="text" id="editTitle" placeholder="Yeni başlıq..." />
+      <textarea id="editBody" placeholder="Yeni məzmun..."></textarea>
+      <button id="saveEdit">✅ Save</button>
+    </div>
+  </div>
+  <script src="./index.js"></script>
+</body>
+</html>
